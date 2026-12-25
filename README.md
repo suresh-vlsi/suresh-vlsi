@@ -1,4 +1,12 @@
 <div align="center">
+  <img src="assets/profile-banner.png"
+       width="100%"
+       alt="Kusumuru Suresh Kumar - VLSI and Semiconductor Engineer"/>
+</div>
+
+<br/>
+
+<div align="center">
 
 # KUSUMURU SURESH KUMAR
 
